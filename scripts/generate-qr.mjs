@@ -23,7 +23,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const PROXY_PATH = path.join(ROOT, "src/proxy.ts")
 const OUT_DIR = path.join(ROOT, "qr-codes")
 const BASE_URL = (
-  process.env.QR_BASE_URL ?? "https://laberinto-elabes-app.vercel.app"
+  process.env.QR_BASE_URL ?? "https://elabel.laberintowines.com"
 ).replace(/\/$/, "")
 
 const SLUG_RE = /^[A-Z]{3}_[A-Z]{2}_\d{2}$/
